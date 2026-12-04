@@ -11,14 +11,17 @@ source .venv/bin/activate
 # התקנת הספריות הנדרשות
 pip install -r requirements.txt
 
+את ההגדרות הבאות יש לשמור מקומית בקובץ `.env` ולא להעלות אותו ל-Git.
+יש להחליף את ערכי הדוגמה בפרטי החיבור של הפרויקט שלך.
 
-את זה לשים בקובץ .env: 
+```dotenv
 # הגדרות חיבור ל-Supabase PostgreSQL
-DATABASE_URL=postgresql+psycopg2://postgres:bopjyr-7fiwte-Tijvaq@db.battqvwiqdcpdehnvgdi.supabase.co:5432/postgres?sslmode=require
+DATABASE_URL=postgresql+psycopg2://YOUR_DB_USER:YOUR_DB_PASSWORD@YOUR_DB_HOST:5432/YOUR_DB_NAME?sslmode=require
 
-# מפתחות API של Supabase (עבור Storage וניהול משתמשים)
-SUPABASE_URL=https://battqvwiqdcpdehnvgdi.supabase.co
-SUPABASE_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJhdHRxdndpcWRjcGRlaG52Z2RpIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc2NzAwNTI2MiwiZXhwIjoyMDgyNTgxMjYyfQ.9eevr1mwtrdv-o6Gd_QI_x-piaLj7Nve-fM7XHF8DzI
+# הגדרות Supabase לצד השרת בלבד
+SUPABASE_URL=https://YOUR_PROJECT_REF.supabase.co
+SUPABASE_KEY=YOUR_SERVER_SIDE_KEY
+```
 
 הרצת השרת:
 cd backend
